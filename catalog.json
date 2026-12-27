@@ -1,0 +1,705 @@
+{
+  "dataset": "JCI-001 Creator Economy Operating Data",
+  "name": "Japan Creator Intelligence",
+  "version": "0.1-draft",
+  "generated_by": "collectors/generate_site.py",
+  "record_count": 20,
+  "categories": {
+    "MARKET": 5,
+    "MONETIZATION": 5,
+    "OPPORTUNITY": 5,
+    "PLATFORM": 5
+  },
+  "canonical_format": "JSON (1 record per file, schemas/creator.schema.json)",
+  "derived_formats": [
+    "CSV (records.csv、メタデータのみ)",
+    "Markdown (records.md、メタデータのみ)"
+  ],
+  "publication_status": "approved_A_pending_deploy_on_or_after_2026-12-27",
+  "publication_note": "公開形態A案（2026-12-20承認）: 全20件のメタデータと、官公庁出典2件（CM-005、MO-005）の本文のみを公開する。残り18件の本文は含めず record_url は null。デプロイは2026-12-27以降。",
+  "records": [
+    {
+      "id": "CM-001",
+      "title": "国内クリエイターエコノミー市場規模",
+      "category": "MARKET",
+      "subcategory": "市場規模",
+      "data_type": "STATISTIC",
+      "description": "日本国内のクリエイターエコノミー市場規模の最新公表推計。市場はクリエイター活動による収入（間接課金・直接課金）とクリエイター支援サービスへの支出の合計として定義される。",
+      "confidence": 93,
+      "status": "license_hold",
+      "status_ja": "ライセンス確認中・公開保留",
+      "license": "要確認・公開保留: 出典ページに再利用ライセンスの明示を確認できなかったため、数値・要約の引用と出典明記に留め、全文転載しない。公開前にライセンス再確認が必要。",
+      "source_name": "一般社団法人クリエイターエコノミー協会 / 三菱UFJリサーチ&コンサルティング株式会社（2025年版 国内クリエイターエコノミー調査）",
+      "source_urls": [
+        "https://prtimes.jp/main/html/rd/p/000000026.000082387.html",
+        "https://www.murc.jp/library/report/cr_251210/",
+        "https://creator-economy.jp/"
+      ],
+      "observed_at": "2026-11-30",
+      "updated_at": "2026-12-27",
+      "update_frequency": "年次（調査公表時）",
+      "related_records": [
+        "CM-002",
+        "CM-003",
+        "CM-005"
+      ],
+      "tags": [
+        "市場規模",
+        "クリエイターエコノミー",
+        "日本",
+        "2024年",
+        "潜在市場"
+      ],
+      "record_url": null
+    },
+    {
+      "id": "CM-002",
+      "title": "国内クリエイターエコノミー市場成長率",
+      "category": "MARKET",
+      "subcategory": "市場成長率",
+      "data_type": "STATISTIC",
+      "description": "国内クリエイターエコノミー市場規模の2021年から2024年にかけての成長率と、出典が整理した主な拡大要因。",
+      "confidence": 92,
+      "status": "license_hold",
+      "status_ja": "ライセンス確認中・公開保留",
+      "license": "要確認・公開保留: 出典ページに再利用ライセンスの明示を確認できなかったため、数値・要約の引用と出典明記に留め、全文転載しない。公開前にライセンス再確認が必要。",
+      "source_name": "一般社団法人クリエイターエコノミー協会 / 三菱UFJリサーチ&コンサルティング株式会社（2025年版 国内クリエイターエコノミー調査）",
+      "source_urls": [
+        "https://prtimes.jp/main/html/rd/p/000000026.000082387.html",
+        "https://www.murc.jp/library/report/cr_251210/"
+      ],
+      "observed_at": "2026-11-30",
+      "updated_at": "2026-12-27",
+      "update_frequency": "年次（調査公表時）",
+      "related_records": [
+        "CM-001",
+        "CM-003",
+        "CM-004"
+      ],
+      "tags": [
+        "成長率",
+        "CAGR",
+        "クリエイターエコノミー",
+        "日本"
+      ],
+      "record_url": null
+    },
+    {
+      "id": "CM-003",
+      "title": "クリエイターの収益構造",
+      "category": "MARKET",
+      "subcategory": "収益構造",
+      "data_type": "OBSERVATION",
+      "description": "国内クリエイターエコノミー調査に基づく収益分野の構成と、プラットフォーム／支援サービスの分類。個別分野ごとの金額・割合は公表抜粋の範囲に限る。",
+      "confidence": 86,
+      "status": "license_hold",
+      "status_ja": "ライセンス確認中・公開保留",
+      "license": "要確認・公開保留: 出典ページに再利用ライセンスの明示を確認できなかったため、数値・要約の引用と出典明記に留め、全文転載しない。公開前にライセンス再確認が必要。",
+      "source_name": "一般社団法人クリエイターエコノミー協会 / 三菱UFJリサーチ&コンサルティング株式会社（2025年版 国内クリエイターエコノミー調査）",
+      "source_urls": [
+        "https://prtimes.jp/main/html/rd/p/000000026.000082387.html",
+        "https://www.murc.jp/library/report/cr_251210/"
+      ],
+      "observed_at": "2026-11-30",
+      "updated_at": "2026-12-27",
+      "update_frequency": "年次（調査公表時）",
+      "related_records": [
+        "CM-001",
+        "CM-002"
+      ],
+      "tags": [
+        "収益構造",
+        "直接課金",
+        "間接課金",
+        "グッズ販売",
+        "スキルシェア",
+        "広告"
+      ],
+      "record_url": null
+    },
+    {
+      "id": "CM-004",
+      "title": "生成AIがクリエイター活動に与える影響",
+      "category": "MARKET",
+      "subcategory": "生成AIの影響",
+      "data_type": "ANALYSIS",
+      "description": "生成AIの普及が国内クリエイターの創作工程、参入、差別化、権利課題に与える影響。業界調査の定性所見と総務省の個人利用統計を分けて記録する。",
+      "confidence": 90,
+      "status": "license_hold",
+      "status_ja": "ライセンス確認中・公開保留",
+      "license": "要確認・公開保留: 出典ページに再利用ライセンスの明示を確認できなかったため、数値・要約の引用と出典明記に留め、全文転載しない。公開前にライセンス再確認が必要。",
+      "source_name": "一般社団法人クリエイターエコノミー協会 / MURC（2025年版調査）および総務省（令和7年版情報通信白書）",
+      "source_urls": [
+        "https://prtimes.jp/main/html/rd/p/000000026.000082387.html",
+        "https://www.soumu.go.jp/johotsusintokei/whitepaper/ja/r07/html/nd112210.html",
+        "https://www.murc.jp/library/report/cr_251210/"
+      ],
+      "observed_at": "2026-11-30",
+      "updated_at": "2026-12-27",
+      "update_frequency": "年次",
+      "related_records": [
+        "CM-002",
+        "CM-005"
+      ],
+      "tags": [
+        "生成AI",
+        "創作効率化",
+        "参入促進",
+        "著作権",
+        "AI利用率"
+      ],
+      "record_url": null
+    },
+    {
+      "id": "CM-005",
+      "title": "日本のインターネット・コンテンツ利用環境",
+      "category": "MARKET",
+      "subcategory": "利用環境・基盤統計",
+      "data_type": "STATISTIC",
+      "description": "クリエイター活動の前提となる日本のインターネット利用、端末保有、配信コンテンツ市場の公的統計（総務省令和7年版情報通信白書）。",
+      "confidence": 94,
+      "status": "publish_candidate",
+      "status_ja": "公開候補",
+      "license": "公開可（条件付き）: 出典である総務省ウェブサイトの利用ルールは政府標準利用規約（第3.0版、公共データ利用規約（PDL1.0）準拠）で、出典明記を条件に複製・公衆送信・翻案が可能、商用利用も可、数値データ・簡単な表・グラフ等は著作権の対象外であることを2026-12-18に確認した。本レコードは数値・要約の引用と出典明記・加工明記に留め、全文転載しない。第三者が権利を有するコンテンツは利用ルールの適用外であるため、白書の文章表現そのものは転載しない。",
+      "source_name": "総務省（令和7年版情報通信白書、出典データは通信利用動向調査ほか）",
+      "source_urls": [
+        "https://www.soumu.go.jp/johotsusintokei/whitepaper/ja/r07/html/nd21b120.html",
+        "https://www.soumu.go.jp/johotsusintokei/whitepaper/ja/r07/html/nd217400.html",
+        "https://www.soumu.go.jp/main_content/001011527.pdf"
+      ],
+      "observed_at": "2026-11-30",
+      "updated_at": "2026-12-27",
+      "update_frequency": "年次（白書公表時）",
+      "related_records": [
+        "CM-001",
+        "CM-004"
+      ],
+      "tags": [
+        "インターネット利用率",
+        "スマートフォン",
+        "動画配信",
+        "音楽配信",
+        "電子書籍",
+        "総務省",
+        "情報通信白書"
+      ],
+      "record_url": "data/CM-005.json"
+    },
+    {
+      "id": "MO-001",
+      "title": "YouTube 広告・視聴者ファンディングの収益分配",
+      "category": "MONETIZATION",
+      "subcategory": "収益分配率・支払条件",
+      "data_type": "FACT",
+      "description": "YouTube パートナーの収益分配率と支払条件。公式ヘルプ「YouTube パートナーの収益の概要」を2026-12-07に直接確認した。動画再生ページ広告、ショート動画、視聴者ファンディングの3モジュールで分配率と計算対象が異なることを分けて記録した。参加条件そのものは PL-001 に記録済みであり、本レコードでは扱わない。",
+      "confidence": 92,
+      "status": "license_hold",
+      "status_ja": "ライセンス確認中・公開保留",
+      "license": "要確認・公開保留: YouTube ヘルプの再利用条件の最終確認が未了のため、制度情報の要約と出典明記に留め全文転載しない。公開前にライセンス再確認が必要。",
+      "source_name": "YouTube ヘルプ「YouTube パートナーの収益の概要」",
+      "source_urls": [
+        "https://support.google.com/youtube/answer/72902?hl=ja&ref_topic=9257988"
+      ],
+      "observed_at": "2026-12-07",
+      "updated_at": "2026-12-07",
+      "update_frequency": "条件改定時（公式ヘルプ更新時）に再確認",
+      "related_records": [
+        "PL-001",
+        "PL-002"
+      ],
+      "tags": [
+        "YouTube",
+        "広告収益",
+        "収益分配",
+        "ショート動画",
+        "視聴者ファンディング",
+        "AdSense"
+      ],
+      "record_url": null
+    },
+    {
+      "id": "MO-002",
+      "title": "note 継続課金（メンバーシップ・定期購読）の実効手取り計算",
+      "category": "MONETIZATION",
+      "subcategory": "継続課金・実効手取り",
+      "data_type": "ANALYSIS",
+      "description": "noteの継続課金2機能（メンバーシップ、定期購読マガジン）の実効手取りを、PL-004とPL-005で公式ヘルプにより確認済みの手数料率だけを使って計算した派生レコード。新規の数値は作らず、計算式・前提・丸め規則を明記する。原典の再確認は2026-12-05（PL-004）と2026-12-06（PL-005）に行ったもので、本レコードはその確認済み数値の合成である。",
+      "confidence": 90,
+      "status": "license_hold",
+      "status_ja": "ライセンス確認中・公開保留",
+      "license": "要確認・公開保留: note ヘルプセンターの再利用条件の最終確認が未了のため、制度情報の要約と出典明記に留め全文転載しない。公開前にライセンス再確認が必要。",
+      "source_name": "note ヘルプセンター（PL-004/PL-005で確認済みの手数料・価格・売上受取・メンバーシップ・定期購読の各記事）",
+      "source_urls": [
+        "https://www.help-note.com/hc/ja/articles/360011358873",
+        "https://www.help-note.com/hc/ja/articles/360011270114",
+        "https://www.help-note.com/hc/ja/articles/360010430873",
+        "https://www.help-note.com/hc/ja/articles/900000163906",
+        "https://www.help-note.com/hc/ja/articles/360000390782"
+      ],
+      "observed_at": "2026-12-08",
+      "updated_at": "2026-12-08",
+      "update_frequency": "入力値（PL-004/PL-005）の再確認時に再計算",
+      "related_records": [
+        "PL-004",
+        "PL-005",
+        "PL-003"
+      ],
+      "tags": [
+        "note",
+        "メンバーシップ",
+        "定期購読マガジン",
+        "継続課金",
+        "実効手取り",
+        "手数料計算"
+      ],
+      "record_url": null
+    },
+    {
+      "id": "MO-003",
+      "title": "デジタル商品・コンテンツ販売の手数料比較（BOOTH／note／pixivFANBOX）",
+      "category": "MONETIZATION",
+      "subcategory": "デジタル商品販売・手数料",
+      "data_type": "ANALYSIS",
+      "description": "デジタル商品・コンテンツ販売の手数料を、BOOTH公式ヘルプ・公式お知らせで2026-12-09に直接確認したダウンロード販売の条件と、PL-003（pixivFANBOX）・PL-004（note）で確認済みの料率を並べ、価格帯別の実効手取りを計算したレコード。販売方法が異なるサービスの数値を混ぜず、計算対象の違いを明記する。",
+      "confidence": 90,
+      "status": "license_hold",
+      "status_ja": "ライセンス確認中・公開保留",
+      "license": "要確認・公開保留: BOOTH／pixiv ヘルプと note ヘルプセンターの再利用条件の最終確認が未了のため、制度情報の要約と出典明記に留め全文転載しない。公開前にライセンス再確認が必要。",
+      "source_name": "BOOTH 公式お知らせおよび BOOTH ヘルプセンター（booth.pixiv.help）、note ヘルプセンター（PL-004）、pixivFANBOX ヘルプセンター（PL-003）",
+      "source_urls": [
+        "https://booth.pm/announcements/832",
+        "https://booth.pixiv.help/hc/ja/articles/115004576874",
+        "https://booth.pixiv.help/hc/ja/articles/231284808",
+        "https://booth.pixiv.help/hc/ja/articles/230690647",
+        "https://booth.pixiv.help/hc/ja/articles/230690667"
+      ],
+      "observed_at": "2026-12-09",
+      "updated_at": "2026-12-10",
+      "update_frequency": "各サービスの公式ヘルプ・お知らせの改定時に再確認",
+      "related_records": [
+        "PL-003",
+        "PL-004",
+        "MO-002"
+      ],
+      "tags": [
+        "BOOTH",
+        "note",
+        "pixivFANBOX",
+        "ダウンロード販売",
+        "販売手数料",
+        "実効手取り"
+      ],
+      "record_url": null
+    },
+    {
+      "id": "MO-004",
+      "title": "アフィリエイト収益の条件（Amazonアソシエイト・プログラム）",
+      "category": "MONETIZATION",
+      "subcategory": "アフィリエイト",
+      "data_type": "FACT",
+      "description": "Amazonアソシエイト・プログラムの紹介料率、適格販売・適格収入の定義、支払条件、アソシエイト表示義務を、運営規約（改定日2026-04-20）、プログラム・ポリシー、紹介料率表別紙を2026-12-11に直接確認して記録したレコード。規約本文の転載はせず条件の要約に留める。",
+      "confidence": 90,
+      "status": "license_hold",
+      "status_ja": "ライセンス確認中・公開保留",
+      "license": "要確認・公開保留: Amazonアソシエイト・プログラム規約類の再利用条件の最終確認が未了のため、条件の要約と出典明記に留め全文転載しない。公開前にライセンス再確認が必要。なお本レコードはJCI自身のAmazonアソシエイト参加やリンク設置を行うものではない。",
+      "source_name": "Amazonアソシエイト・セントラル（アマゾンジャパン合同会社: 運営規約、プログラム・ポリシー、紹介料率表別紙）",
+      "source_urls": [
+        "https://affiliate.amazon.co.jp/help/operating/agreement/ref=amb_link_VqU6zQpLPoGNiGhXTFh1Bg_1?pf_rd_p=8968d6a6-ac08-4905-8895-def83e09d01a",
+        "https://affiliate.amazon.co.jp/help/operating/policies?pf_rd_p=a977f11e-b713-4ed5-a439-a5db7079df97&ref_=amb_link_tX-VmYUmQZS7A0MLRIAHdA_2&pf_rd_r=1CPD6P2ZXZQG5YWZXYKZ",
+        "https://affiliate.amazon.co.jp/help/node/topic/GRXPHT8U84RAYDXZ"
+      ],
+      "observed_at": "2026-12-11",
+      "updated_at": "2026-12-11",
+      "update_frequency": "運営規約・料率表の改定時に再確認（料率は改定が頻繁なため利用前に公式料率表で再確認する）",
+      "related_records": [
+        "MO-001",
+        "MO-005",
+        "PL-004"
+      ],
+      "tags": [
+        "アフィリエイト",
+        "Amazonアソシエイト",
+        "紹介料率",
+        "適格販売",
+        "適格収入",
+        "表示義務"
+      ],
+      "record_url": null
+    },
+    {
+      "id": "MO-005",
+      "title": "案件・タイアップ収益と表示義務（ステルスマーケティング規制）",
+      "category": "MONETIZATION",
+      "subcategory": "企業案件・法令表示",
+      "data_type": "FACT",
+      "description": "企業案件・タイアップ・アフィリエイトで収益を得る際に伴う表示義務を、消費者庁の特設ページ、令和5年内閣府告示第19号の本文、消費者庁「ステルスマーケティングに関するQ&A」を2026-12-10に直接確認して記録したレコード。収益額や料率ではなく、表示義務という収益化の条件面を扱う。法令解釈の助言は行わず、公式案内の要約に留める。",
+      "confidence": 92,
+      "status": "publish_candidate",
+      "status_ja": "公開候補",
+      "license": "公開可（条件付き）: 出典である消費者庁ウェブサイトの利用条件は政府標準利用規約（第2.0版）準拠でクリエイティブ・コモンズ表示4.0国際と互換し、出典明記を条件に複製・公衆送信・翻案が可能、商用利用も可であることを2026-12-18に確認した。本レコードは制度情報の要約と出典明記・加工明記に留め、全文転載しない。告示本文等の法令類も要約のみとし転載しない。",
+      "source_name": "消費者庁（特設ページ、令和5年内閣府告示第19号本文、ステルスマーケティングに関するQ&A）",
+      "source_urls": [
+        "https://www.caa.go.jp/policies/policy/representation/fair_labeling/stealth_marketing/",
+        "https://www.caa.go.jp/policies/policy/representation/fair_labeling/public_notice/assets/representation_cms216_230328_07.pdf",
+        "https://www.caa.go.jp/policies/policy/representation/fair_labeling/faq/stealth_marketing/"
+      ],
+      "observed_at": "2026-12-10",
+      "updated_at": "2026-12-27",
+      "update_frequency": "消費者庁の公式案内・Q&A・運用基準の改定時に再確認",
+      "related_records": [
+        "MO-001",
+        "MO-004"
+      ],
+      "tags": [
+        "ステルスマーケティング",
+        "景品表示法",
+        "タイアップ",
+        "アフィリエイト",
+        "表示義務",
+        "消費者庁"
+      ],
+      "record_url": "data/MO-005.json"
+    },
+    {
+      "id": "OP-001",
+      "title": "低価格デジタル商品における固定額手数料の負担と価格設計",
+      "category": "OPPORTUNITY",
+      "subcategory": "価格設計・デジタル商品販売",
+      "data_type": "ANALYSIS",
+      "description": "MO-003で公式確認済みのBOOTHダウンロード販売の料率（商品価格×5.6%+45円、切り上げ、無料配布0円）だけを使い、価格帯ごとの実効手数料率と固定額45円の負担割合を計算し、価格の底上げ・バンドル販売・無料配布の使い分けという価格設計上の機会を整理した派生レコード。新規の一次調査は行わず、新しい外部数値は根拠にしていない。入力値の原典確認は2026-12-09（MO-003）と2026-12-10（振込手数料の境界確定）。",
+      "confidence": 90,
+      "status": "license_hold",
+      "status_ja": "ライセンス確認中・公開保留",
+      "license": "要確認・公開保留: BOOTH／pixiv ヘルプの再利用条件の最終確認が未了のため、制度情報の要約と出典明記に留め全文転載しない。公開前にライセンス再確認が必要。",
+      "source_name": "BOOTH 公式お知らせおよび BOOTH ヘルプセンター（booth.pixiv.help）（MO-003で確認済み）",
+      "source_urls": [
+        "https://booth.pm/announcements/832",
+        "https://booth.pixiv.help/hc/ja/articles/115004576874",
+        "https://booth.pixiv.help/hc/ja/articles/231284808",
+        "https://booth.pixiv.help/hc/ja/articles/230690647",
+        "https://booth.pixiv.help/hc/ja/articles/230690667"
+      ],
+      "observed_at": "2026-12-12",
+      "updated_at": "2026-12-12",
+      "update_frequency": "入力値（MO-003）の再確認時に再計算",
+      "related_records": [
+        "MO-003",
+        "PL-003",
+        "PL-004"
+      ],
+      "tags": [
+        "BOOTH",
+        "ダウンロード販売",
+        "価格設計",
+        "実効手数料率",
+        "固定額手数料",
+        "バンドル販売"
+      ],
+      "record_url": null
+    },
+    {
+      "id": "OP-002",
+      "title": "継続課金における機能選択と実効手取りの差",
+      "category": "OPPORTUNITY",
+      "subcategory": "継続課金・機能選択",
+      "data_type": "ANALYSIS",
+      "description": "MO-002（note継続課金の実効手取り計算）とPL-005（メンバーシップ・定期購読マガジンの条件差）で公式確認済みの数値・条件だけを使い、JCI独自指標「固定費回収人数」を初めて適用して、定期購読マガジンのプレミアム月額500円を何人の購読で賄えるか、同じ会費・同じ人数では金額面でどちらが上回るか、金額以外の条件（更新義務・閲覧範囲）がその差を補う判断材料になるかを整理した派生レコード。新規の一次調査は行わず、新しい外部数値は根拠にしていない。入力値の原典確認は2026-12-05（PL-004）と2026-12-06（PL-005）。",
+      "confidence": 90,
+      "status": "license_hold",
+      "status_ja": "ライセンス確認中・公開保留",
+      "license": "要確認・公開保留: note ヘルプセンターの再利用条件の最終確認が未了のため、制度情報の要約と出典明記に留め全文転載しない。公開前にライセンス再確認が必要。",
+      "source_name": "note ヘルプセンター（MO-002／PL-004／PL-005で確認済み）",
+      "source_urls": [
+        "https://www.help-note.com/hc/ja/articles/360011358873",
+        "https://www.help-note.com/hc/ja/articles/360011270114",
+        "https://www.help-note.com/hc/ja/articles/360010430873",
+        "https://www.help-note.com/hc/ja/articles/900000163906",
+        "https://www.help-note.com/hc/ja/articles/360000390782"
+      ],
+      "observed_at": "2026-12-13",
+      "updated_at": "2026-12-13",
+      "update_frequency": "入力値（PL-004／PL-005／MO-002）の再確認時に再計算",
+      "related_records": [
+        "MO-002",
+        "PL-005",
+        "PL-004"
+      ],
+      "tags": [
+        "note",
+        "メンバーシップ",
+        "定期購読マガジン",
+        "継続課金",
+        "固定費回収人数",
+        "実効手取り",
+        "機能選択"
+      ],
+      "record_url": null
+    },
+    {
+      "id": "OP-003",
+      "title": "アフィリエイトのカテゴリー料率差による商材選定",
+      "category": "OPPORTUNITY",
+      "subcategory": "アフィリエイト・商材選定",
+      "data_type": "ANALYSIS",
+      "description": "MO-004（Amazonアソシエイト・プログラム）で2026-12-11に公式確認済みのカテゴリー別紹介料率だけを使い、JCI独自指標「カテゴリー料率倍率」を初めて適用して、同じ適格収入でもカテゴリーで紹介料がどれだけ変わるか、紹介料1,000円と銀行振込最低額5,000円に必要な適格収入がカテゴリーでどれだけ違うか、定額の特別プログラム紹介料が通常料率換算でどの規模に相当するかを整理した派生レコード。新規の一次調査は行わず、新しい外部数値は根拠にしていない。料率は商品価格ではなく控除後の適格収入に掛かる前提を全計算に明記する。",
+      "confidence": 90,
+      "status": "license_hold",
+      "status_ja": "ライセンス確認中・公開保留",
+      "license": "要確認・公開保留: Amazonアソシエイト・プログラム規約類の再利用条件の最終確認が未了のため、条件の要約と出典明記に留め全文転載しない。公開前にライセンス再確認が必要。",
+      "source_name": "Amazonアソシエイト・セントラル（MO-004で確認済み: 運営規約、プログラム・ポリシー、紹介料率表別紙）",
+      "source_urls": [
+        "https://affiliate.amazon.co.jp/help/operating/agreement/ref=amb_link_VqU6zQpLPoGNiGhXTFh1Bg_1?pf_rd_p=8968d6a6-ac08-4905-8895-def83e09d01a",
+        "https://affiliate.amazon.co.jp/help/operating/policies?pf_rd_p=a977f11e-b713-4ed5-a439-a5db7079df97&ref_=amb_link_tX-VmYUmQZS7A0MLRIAHdA_2&pf_rd_r=1CPD6P2ZXZQG5YWZXYKZ",
+        "https://affiliate.amazon.co.jp/help/node/topic/GRXPHT8U84RAYDXZ"
+      ],
+      "observed_at": "2026-12-14",
+      "updated_at": "2026-12-14",
+      "update_frequency": "入力値（MO-004）の再確認時に再計算",
+      "related_records": [
+        "MO-004",
+        "MO-005"
+      ],
+      "tags": [
+        "アフィリエイト",
+        "Amazonアソシエイト",
+        "カテゴリー料率倍率",
+        "紹介料率",
+        "商材選定",
+        "適格収入"
+      ],
+      "record_url": null
+    },
+    {
+      "id": "OP-004",
+      "title": "表示義務を先に満たすタイアップ運用による案件継続",
+      "category": "OPPORTUNITY",
+      "subcategory": "案件・信頼",
+      "data_type": "ANALYSIS",
+      "description": "MO-005（2026-12-10に消費者庁の特設ページ・令和5年内閣府告示第19号・ステルスマーケティングQ&Aを直接確認）とMO-004（2026-12-11にAmazonアソシエイト運営規約第5条を確認）の確認済み条件だけを使い、二つの表示義務（景品表示法上の明瞭化とプログラム独自の定型文言）を投稿前に点検できるチェックリストの形に整理した派生レコード。新規の一次調査は行わず、新しい外部情報は根拠にしていない。数値指標は入力が定性条件のため適用せず、点検項目の数と根拠の対応で構造化した。法的判断は行わない。",
+      "confidence": 90,
+      "status": "license_hold",
+      "status_ja": "ライセンス確認中・公開保留",
+      "license": "要確認・公開保留: 消費者庁サイト掲載資料の再利用条件（政府標準利用規約の適用範囲）とAmazonアソシエイト・プログラム規約類の再利用条件の最終確認が未了のため、条件の要約と出典明記に留め全文転載しない。公開前にライセンス再確認が必要。",
+      "source_name": "消費者庁（MO-005で確認済み: 特設ページ、令和5年内閣府告示第19号、ステルスマーケティングに関するQ&A）／Amazonアソシエイト・セントラル（MO-004で確認済み: 運営規約第5条）",
+      "source_urls": [
+        "https://www.caa.go.jp/policies/policy/representation/fair_labeling/stealth_marketing/",
+        "https://www.caa.go.jp/policies/policy/representation/fair_labeling/public_notice/assets/representation_cms216_230328_07.pdf",
+        "https://www.caa.go.jp/policies/policy/representation/fair_labeling/faq/stealth_marketing/",
+        "https://affiliate.amazon.co.jp/help/operating/agreement/ref=amb_link_VqU6zQpLPoGNiGhXTFh1Bg_1?pf_rd_p=8968d6a6-ac08-4905-8895-def83e09d01a"
+      ],
+      "observed_at": "2026-12-15",
+      "updated_at": "2026-12-15",
+      "update_frequency": "入力値（MO-005／MO-004）の再確認時に項目を更新",
+      "related_records": [
+        "MO-005",
+        "MO-004"
+      ],
+      "tags": [
+        "タイアップ",
+        "表示義務",
+        "ステルスマーケティング",
+        "景品表示法",
+        "Amazonアソシエイト",
+        "チェックリスト"
+      ],
+      "record_url": null
+    },
+    {
+      "id": "OP-005",
+      "title": "スマートフォン中心の利用環境と地域データの活用余地",
+      "category": "OPPORTUNITY",
+      "subcategory": "市場環境・地域",
+      "data_type": "ANALYSIS",
+      "description": "CM-005（2026-11-30に総務省令和7年版情報通信白書を直接確認）の確認済み数値と、docs/resas-assessment.md（2026-11-30評価、RESAS公式マニュアル・公式データ一覧・関連サービス利用規約に基づく）の確認済み制約だけを使い、モバイル前提の発信設計が標準であることと、地域データは出典明記条件の範囲で背景補強に留めることを、機会と制約の両面で整理した派生レコード。新規の一次調査は行わず、新しい外部情報は根拠にしていない。",
+      "confidence": 90,
+      "status": "license_hold",
+      "status_ja": "ライセンス確認中・公開保留",
+      "license": "要確認・公開保留: 総務省白書の再利用条件の最終確認が未了のため数値・要約の引用と出典明記に留め全文転載しない。RESASは出典明記が必須で関連サービス規約は政府標準利用規約2.0準拠と評価済みだが、本体規約の商用明文は未確認のため公開前に再確認が必要。民間データは含まない。",
+      "source_name": "総務省（令和7年版情報通信白書、CM-005で確認済み）／RESAS（地域経済分析システム、docs/resas-assessment.mdで評価済み）",
+      "source_urls": [
+        "https://www.soumu.go.jp/johotsusintokei/whitepaper/ja/r07/html/nd21b120.html",
+        "https://www.soumu.go.jp/johotsusintokei/whitepaper/ja/r07/html/nd217400.html",
+        "https://resas.go.jp/"
+      ],
+      "observed_at": "2026-12-16",
+      "updated_at": "2026-12-27",
+      "update_frequency": "入力値（CM-005）の再確認時と、RESASの利用条件・ダウンロード可否を再確認した時に更新",
+      "related_records": [
+        "CM-005"
+      ],
+      "tags": [
+        "スマートフォン",
+        "モバイル",
+        "利用環境",
+        "RESAS",
+        "地域データ",
+        "総務省",
+        "情報通信白書"
+      ],
+      "record_url": null
+    },
+    {
+      "id": "PL-001",
+      "title": "YouTube パートナー プログラム（YPP）参加条件",
+      "category": "PLATFORM",
+      "subcategory": "制度・参加条件",
+      "data_type": "FACT",
+      "description": "YouTube パートナー プログラム（YPP）の参加に必要な前提条件と参加基準。公式ヘルプの日本語ページを2026-12-03に直接確認した。",
+      "confidence": 92,
+      "status": "license_hold",
+      "status_ja": "ライセンス確認中・公開保留",
+      "license": "要確認・公開保留: Google ヘルプの再利用条件の最終確認が未了のため、制度情報の要約と出典明記に留め全文転載しない。公開前にライセンス再確認が必要。",
+      "source_name": "YouTube ヘルプ「YouTube パートナー プログラムの概要と利用資格」",
+      "source_urls": [
+        "https://support.google.com/youtube/answer/72851?hl=ja&ref_topic=9153642"
+      ],
+      "observed_at": "2026-12-03",
+      "updated_at": "2026-12-27",
+      "update_frequency": "条件改定時（公式ヘルプ更新時）に再確認",
+      "related_records": [
+        "PL-002",
+        "CM-001"
+      ],
+      "tags": [
+        "YouTube",
+        "YPP",
+        "収益化",
+        "参加条件",
+        "プラットフォーム"
+      ],
+      "record_url": null
+    },
+    {
+      "id": "PL-002",
+      "title": "TikTok Creator Rewards Program 参加条件",
+      "category": "PLATFORM",
+      "subcategory": "制度・参加条件",
+      "data_type": "FACT",
+      "description": "TikTok Creator Rewards Program の参加条件。公式サポート説明と公式規約（Apr 2025、日本・韓国向けページ）の両方を2026-12-03に確認したが、フォロワー下限の記載が公式資料間で食い違うため、その食い違い自体を事実として記録する。",
+      "confidence": 80,
+      "status": "license_hold",
+      "status_ja": "ライセンス確認中・公開保留",
+      "license": "要確認・公開保留: TikTok 規約・ヘルプの再利用条件の最終確認が未了のため、条件情報の要約と出典明記に留め規約本文の転載はしない。公開前にライセンス再確認が必要。",
+      "source_name": "TikTok 公式サポート「Creator Rewards Program」/ TikTok 公式規約「TikTok Creator Rewards Program Terms」（Apr 2025）",
+      "source_urls": [
+        "https://support.tiktok.com/en/using-tiktok/creator-tools/creator-rewards-program",
+        "https://www.tiktok.com/legal/page/global/tiktok-creator-rewards-program-jp-kr/en"
+      ],
+      "observed_at": "2026-12-03",
+      "updated_at": "2026-12-03",
+      "update_frequency": "条件改定時および Data Gap 解消時に再確認",
+      "related_records": [
+        "PL-001"
+      ],
+      "tags": [
+        "TikTok",
+        "Creator Rewards",
+        "収益化",
+        "参加条件",
+        "Data Gap"
+      ],
+      "record_url": null
+    },
+    {
+      "id": "PL-003",
+      "title": "pixivFANBOX 月額支援の仕組みと手数料",
+      "category": "PLATFORM",
+      "subcategory": "ファン支援・手数料",
+      "data_type": "FACT",
+      "description": "pixivFANBOXの月額支援におけるサービス手数料、振込手数料、支援プランの価格設定範囲。公式ヘルプセンターの手数料記事とプラン価格記事を2026-12-04に直接確認した。",
+      "confidence": 90,
+      "status": "license_hold",
+      "status_ja": "ライセンス確認中・公開保留",
+      "license": "要確認・公開保留: ピクシブ／FANBOX ヘルプの再利用条件の最終確認が未了のため、制度情報の要約と出典明記に留め全文転載しない。公開前にライセンス再確認が必要。",
+      "source_name": "pixivFANBOX ヘルプセンター「手数料はいくらかかりますか？」および「How does plan pricing work?」",
+      "source_urls": [
+        "https://fanbox.pixiv.help/hc/ja/articles/360003726293-%E6%89%8B%E6%95%B0%E6%96%99%E3%81%AF%E3%81%84%E3%81%8F%E3%82%89%E3%81%8B%E3%81%8B%E3%82%8A%E3%81%BE%E3%81%99%E3%81%8B",
+        "https://fanbox.pixiv.help/hc/en-us/articles/4508523951769-How-does-plan-pricing-work"
+      ],
+      "observed_at": "2026-12-04",
+      "updated_at": "2026-12-27",
+      "update_frequency": "条件改定時（公式ヘルプ更新時）に再確認",
+      "related_records": [
+        "PL-004",
+        "PL-001"
+      ],
+      "tags": [
+        "pixivFANBOX",
+        "FANBOX",
+        "月額支援",
+        "手数料",
+        "プラットフォーム"
+      ],
+      "record_url": null
+    },
+    {
+      "id": "PL-004",
+      "title": "note 有料記事・有料マガジンの販売条件と手数料",
+      "category": "PLATFORM",
+      "subcategory": "販売条件・手数料",
+      "data_type": "FACT",
+      "description": "noteの有料記事・有料マガジンの販売条件。公式ヘルプセンターの手数料記事、価格設定記事、売上金受取記事を2026-12-05に直接確認した。",
+      "confidence": 91,
+      "status": "license_hold",
+      "status_ja": "ライセンス確認中・公開保留",
+      "license": "要確認・公開保留: note ヘルプセンターの再利用条件の最終確認が未了のため、制度情報の要約と出典明記に留め全文転載しない。公開前にライセンス再確認が必要。",
+      "source_name": "note ヘルプセンター「コンテンツを販売する際に引かれる手数料」「価格の設定とお支払い方法について」「売上金を受け取る」",
+      "source_urls": [
+        "https://www.help-note.com/hc/ja/articles/360011358873",
+        "https://www.help-note.com/hc/ja/articles/360011270114",
+        "https://www.help-note.com/hc/ja/articles/360010430873"
+      ],
+      "observed_at": "2026-12-05",
+      "updated_at": "2026-12-27",
+      "update_frequency": "条件改定時（公式ヘルプ更新時）に再確認",
+      "related_records": [
+        "PL-005",
+        "PL-003"
+      ],
+      "tags": [
+        "note",
+        "有料記事",
+        "有料マガジン",
+        "手数料",
+        "プラットフォーム"
+      ],
+      "record_url": null
+    },
+    {
+      "id": "PL-005",
+      "title": "note メンバーシップ・定期購読マガジンの条件",
+      "category": "PLATFORM",
+      "subcategory": "継続課金条件",
+      "data_type": "FACT",
+      "description": "noteのメンバーシップと定期購読マガジンの条件差。公式ヘルプセンターの「メンバーシップとは」「メンバーシップをつくる」「メンバーシップの審査について」「定期購読マガジンとは」「定期購読マガジンをつくる」「有料マガジンと定期購読マガジンの閲覧できるコンテンツの違い」を2026-12-06に直接確認し、2機能を混ぜず分けて記録した。",
+      "confidence": 90,
+      "status": "license_hold",
+      "status_ja": "ライセンス確認中・公開保留",
+      "license": "要確認・公開保留: note ヘルプセンターの再利用条件の最終確認が未了のため、制度情報の要約と出典明記に留め全文転載しない。公開前にライセンス再確認が必要。",
+      "source_name": "note ヘルプセンター「メンバーシップとは」「メンバーシップをつくる」「メンバーシップの審査について」「定期購読マガジンとは」「定期購読マガジンをつくる」「有料マガジンと定期購読マガジンの閲覧できるコンテンツの違い」",
+      "source_urls": [
+        "https://www.help-note.com/hc/ja/articles/900000163906",
+        "https://www.help-note.com/hc/ja/articles/22752829171225",
+        "https://www.help-note.com/hc/ja/articles/13936447846297",
+        "https://www.help-note.com/hc/ja/articles/360000390782",
+        "https://www.help-note.com/hc/ja/articles/360011359353",
+        "https://www.help-note.com/hc/ja/articles/360011359073"
+      ],
+      "observed_at": "2026-12-06",
+      "updated_at": "2026-12-27",
+      "update_frequency": "条件改定時（公式ヘルプ更新時）に再確認",
+      "related_records": [
+        "PL-004",
+        "PL-003"
+      ],
+      "tags": [
+        "note",
+        "メンバーシップ",
+        "定期購読マガジン",
+        "サブスクリプション",
+        "プラットフォーム"
+      ],
+      "record_url": null
+    }
+  ]
+}

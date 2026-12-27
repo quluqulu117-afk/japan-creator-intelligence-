@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Japan Creator Intelligence - データ取得ページ</title>
+</head>
+<body>
+<h1>Japan Creator Intelligence (JCI)</h1>
+<p>日本のクリエイターエコノミーの構造化データ。収益化の条件・制度・手数料を、出典・取得日・信頼度付きで整理する。</p>
+<p><strong>公開範囲（A案）:</strong>全20件のメタデータと、官公庁出典2件（CM-005、MO-005）の本文のみを公開する。残り18件の本文はライセンス確認が取れるまで公開しない。</p>
+<h2>データの取得方法</h2>
+<ol>
+<li>AIエージェントは <a href="llms.txt">llms.txt</a> を最初に読むこと。</li>
+<li>機械可読カタログ: <a href="catalog.json">catalog.json</a> (全20件のメタデータ。本文リンクは2件のみ)</li>
+<li>索引: <a href="records.csv">records.csv</a> / <a href="records.md">records.md</a> (メタデータのみ)</li>
+<li>利用ガイド: <a href="ai-guide.md">ai-guide.md</a> / 利用条件: <a href="terms.md">terms.md</a> / 更新履歴: <a href="changelog.md">changelog.md</a></li>
+<li>レコード本文は下表の CM-005 と MO-005 のみリンクする。</li>
+</ol>
+<h2>レコード一覧 (全20件)</h2>
+<table border="1" cellspacing="0" cellpadding="4">
+<tr><th>ID</th><th>タイトル</th><th>分類</th><th>品質</th><th>状態</th><th>更新日</th><th>本文</th></tr>
+<tr><td>CM-001</td><td>国内クリエイターエコノミー市場規模</td><td>MARKET</td><td>93</td><td>ライセンス確認中・公開保留</td><td>2026-12-27</td><td>メタデータのみ</td></tr>
+<tr><td>CM-002</td><td>国内クリエイターエコノミー市場成長率</td><td>MARKET</td><td>92</td><td>ライセンス確認中・公開保留</td><td>2026-12-27</td><td>メタデータのみ</td></tr>
+<tr><td>CM-003</td><td>クリエイターの収益構造</td><td>MARKET</td><td>86</td><td>ライセンス確認中・公開保留</td><td>2026-12-27</td><td>メタデータのみ</td></tr>
+<tr><td>CM-004</td><td>生成AIがクリエイター活動に与える影響</td><td>MARKET</td><td>90</td><td>ライセンス確認中・公開保留</td><td>2026-12-27</td><td>メタデータのみ</td></tr>
+<tr><td>CM-005</td><td>日本のインターネット・コンテンツ利用環境</td><td>MARKET</td><td>94</td><td>公開候補</td><td>2026-12-27</td><td><a href="data/CM-005.json">本文JSON</a></td></tr>
+<tr><td>MO-001</td><td>YouTube 広告・視聴者ファンディングの収益分配</td><td>MONETIZATION</td><td>92</td><td>ライセンス確認中・公開保留</td><td>2026-12-07</td><td>メタデータのみ</td></tr>
+<tr><td>MO-002</td><td>note 継続課金（メンバーシップ・定期購読）の実効手取り計算</td><td>MONETIZATION</td><td>90</td><td>ライセンス確認中・公開保留</td><td>2026-12-08</td><td>メタデータのみ</td></tr>
+<tr><td>MO-003</td><td>デジタル商品・コンテンツ販売の手数料比較（BOOTH／note／pixivFANBOX）</td><td>MONETIZATION</td><td>90</td><td>ライセンス確認中・公開保留</td><td>2026-12-10</td><td>メタデータのみ</td></tr>
+<tr><td>MO-004</td><td>アフィリエイト収益の条件（Amazonアソシエイト・プログラム）</td><td>MONETIZATION</td><td>90</td><td>ライセンス確認中・公開保留</td><td>2026-12-11</td><td>メタデータのみ</td></tr>
+<tr><td>MO-005</td><td>案件・タイアップ収益と表示義務（ステルスマーケティング規制）</td><td>MONETIZATION</td><td>92</td><td>公開候補</td><td>2026-12-27</td><td><a href="data/MO-005.json">本文JSON</a></td></tr>
+<tr><td>OP-001</td><td>低価格デジタル商品における固定額手数料の負担と価格設計</td><td>OPPORTUNITY</td><td>90</td><td>ライセンス確認中・公開保留</td><td>2026-12-12</td><td>メタデータのみ</td></tr>
+<tr><td>OP-002</td><td>継続課金における機能選択と実効手取りの差</td><td>OPPORTUNITY</td><td>90</td><td>ライセンス確認中・公開保留</td><td>2026-12-13</td><td>メタデータのみ</td></tr>
+<tr><td>OP-003</td><td>アフィリエイトのカテゴリー料率差による商材選定</td><td>OPPORTUNITY</td><td>90</td><td>ライセンス確認中・公開保留</td><td>2026-12-14</td><td>メタデータのみ</td></tr>
+<tr><td>OP-004</td><td>表示義務を先に満たすタイアップ運用による案件継続</td><td>OPPORTUNITY</td><td>90</td><td>ライセンス確認中・公開保留</td><td>2026-12-15</td><td>メタデータのみ</td></tr>
+<tr><td>OP-005</td><td>スマートフォン中心の利用環境と地域データの活用余地</td><td>OPPORTUNITY</td><td>90</td><td>ライセンス確認中・公開保留</td><td>2026-12-27</td><td>メタデータのみ</td></tr>
+<tr><td>PL-001</td><td>YouTube パートナー プログラム（YPP）参加条件</td><td>PLATFORM</td><td>92</td><td>ライセンス確認中・公開保留</td><td>2026-12-27</td><td>メタデータのみ</td></tr>
+<tr><td>PL-002</td><td>TikTok Creator Rewards Program 参加条件</td><td>PLATFORM</td><td>80</td><td>ライセンス確認中・公開保留</td><td>2026-12-03</td><td>メタデータのみ</td></tr>
+<tr><td>PL-003</td><td>pixivFANBOX 月額支援の仕組みと手数料</td><td>PLATFORM</td><td>90</td><td>ライセンス確認中・公開保留</td><td>2026-12-27</td><td>メタデータのみ</td></tr>
+<tr><td>PL-004</td><td>note 有料記事・有料マガジンの販売条件と手数料</td><td>PLATFORM</td><td>91</td><td>ライセンス確認中・公開保留</td><td>2026-12-27</td><td>メタデータのみ</td></tr>
+<tr><td>PL-005</td><td>note メンバーシップ・定期購読マガジンの条件</td><td>PLATFORM</td><td>90</td><td>ライセンス確認中・公開保留</td><td>2026-12-27</td><td>メタデータのみ</td></tr>
+</table>
+<p>事実 (facts) と分析 (analysis) と仮説 (hypothesis) はレコード内で分離している。仮説を事実として引用しないこと。</p>
+</body>
+</html>
